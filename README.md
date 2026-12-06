@@ -1,4 +1,4 @@
-# Embedded C++ Portfolio
+# Embedded C++ 
 
 Practice projects for embedded systems and firmware development, written in C++.
 Each project lives in its own folder with a README, build instructions and tests.
