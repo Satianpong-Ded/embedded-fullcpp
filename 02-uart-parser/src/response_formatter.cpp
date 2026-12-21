@@ -105,3 +105,19 @@ bool formatLineTooLong(
     return written >= 0 &&
            static_cast<std::size_t>(written) < bufferSize;
 }
+
+bool formatRxOverflow(
+    char* buffer,
+    std::size_t bufferSize)
+{
+    if (buffer == nullptr || bufferSize == 0){
+        return false;
+    }
+    const int written = std::snprintf(
+        buffer,
+        bufferSize,
+        "ERR RX OVERFLOW"
+    );
+    return written >= 0 &&
+           static_cast<std::size_t>(written) < bufferSize;
+}

@@ -24,4 +24,9 @@ bool formatLineTooLong(
     std::size_t bufferSize
 );
 
+bool formatRxOverflow(
+    char* buffer,
+    std::size_t bufferSize
+);
+
 #endif
