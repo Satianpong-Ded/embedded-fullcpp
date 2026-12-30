@@ -6,7 +6,7 @@ structured so the logic builds and is unit-tested on a PC without any hardware.
 Status:
 - [x] Line assembler, command parser, non-blocking LED controller, response formatter
 - [x] Unit tests (`make test`, `make sanitize`)
-- [ ] Pipeline using the ring buffer from project 01
+- [x] Pipeline using the ring buffer from project 01
 - [ ] ESP32 sketch and Wokwi simulation
 - [ ] Full documentation
 
